@@ -1,0 +1,5 @@
+bin/
+obj/
+*.user
+.vs/
+resumo_por_agente.csv
